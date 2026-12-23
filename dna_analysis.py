@@ -1,4 +1,3 @@
-
 def analyse_dna(sequence):
 
     sequence = sequence.upper()
