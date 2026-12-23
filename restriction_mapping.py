@@ -1,4 +1,3 @@
-
 from Bio.Seq import Seq
 from Bio.Restriction import EcoRI, BamHI, HindIII, PstI, HaeIII
 import pandas as pd
