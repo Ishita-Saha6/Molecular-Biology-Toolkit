@@ -1,4 +1,3 @@
-
 import primer3
 
 def design_primers(sequence):
