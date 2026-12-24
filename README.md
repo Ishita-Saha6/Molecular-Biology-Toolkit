@@ -126,7 +126,7 @@ Molecular-Biology-Toolkit/
 To run the application locally:
 
 1. Clone the repository
-git clone https://github.com/YOUR-USERNAME/Molecular-Biology-Toolkit.git
+git clone
 
 2. Navigate to the project folder
 cd Molecular-Biology-Toolkit
