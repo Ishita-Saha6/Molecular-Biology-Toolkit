@@ -72,27 +72,25 @@ Features:
    <img width="1878" height="903" alt="Screenshot (982)" src="https://github.com/user-attachments/assets/4b1af348-7ee5-4c87-83d4-5c6f3277618e" />
    
 2. DNA Sequence Analyzer
-<img width="1890" height="901" alt="Screenshot (983)" src="https://github.com/user-attachments/assets/9bdd9ee7-d773-40c1-8c08-7ca7a95a9223" />
-<img width="1886" height="884" alt="Screenshot (984)" src="https://github.com/user-attachments/assets/d027817c-2780-4769-ac4c-21e903191852" />
-<img width="1890" height="899" alt="Screenshot (985)" src="https://github.com/user-attachments/assets/0e9f0c51-aa34-43df-828a-92a2f51ba546" />
-<img width="1894" height="899" alt="Screenshot (986)" src="https://github.com/user-attachments/assets/4750c403-9f84-4e6e-8e2d-c8a356981ddd" />
+<img width="1888" height="880" alt="Screenshot (1001)" src="https://github.com/user-attachments/assets/b25c524d-c8b2-4ab9-b1b0-a4a9fae49a5c" />
+<img width="1879" height="886" alt="Screenshot (1002)" src="https://github.com/user-attachments/assets/6941bdd0-50e9-4844-9845-17e5a61fbf47" />
+<img width="1871" height="886" alt="Screenshot (1003)" src="https://github.com/user-attachments/assets/39ed3bf7-1897-42fa-a082-30eb5db12b03" />
 
 3. PCR Primer Designer
-<img width="1890" height="895" alt="Screenshot (987)" src="https://github.com/user-attachments/assets/4a68aa8f-4264-49e0-92d3-4773d8a6d8f8" />
-<img width="1894" height="897" alt="Screenshot (988)" src="https://github.com/user-attachments/assets/9feec102-d0aa-4d50-a9e5-4dcd1b437805" />
-<img width="1882" height="888" alt="Screenshot (989)" src="https://github.com/user-attachments/assets/312a1646-7ff6-4515-b569-efe7509c57b6" />
+<img width="1863" height="884" alt="Screenshot (1004)" src="https://github.com/user-attachments/assets/5f21781b-1eb3-4134-a457-15760bf35446" />
+<img width="1884" height="893" alt="Screenshot (1005)" src="https://github.com/user-attachments/assets/ee829eaa-1daa-4f82-b74f-1a1c9cea0ab3" />
+<img width="1878" height="886" alt="Screenshot (1006)" src="https://github.com/user-attachments/assets/a046aee4-c371-46c2-adab-74cbbc6fe0cf" />
 
 4. Restriction Enzyme Mapper – Linear Map
-<img width="1886" height="892" alt="Screenshot (990)" src="https://github.com/user-attachments/assets/3ab52d94-3a44-446b-9fe8-32f4150561b3" />
-<img width="1896" height="903" alt="Screenshot (991)" src="https://github.com/user-attachments/assets/2274ef03-f672-45a6-a80a-2f111ab7fdb6" />
-<img width="1894" height="890" alt="Screenshot (992)" src="https://github.com/user-attachments/assets/b84cd350-6207-4449-a58f-9a478415a9f7" />
-<img width="1878" height="891" alt="Screenshot (993)" src="https://github.com/user-attachments/assets/5fe17c51-eaae-4f48-affe-85f84d1eb90d" />
+<img width="1871" height="896" alt="Screenshot (1007)" src="https://github.com/user-attachments/assets/765a7e73-da72-4460-b94c-4f47a5cf7b30" />
+<img width="1888" height="892" alt="Screenshot (1008)" src="https://github.com/user-attachments/assets/57e9acc5-2f34-4191-a4bf-b1b6be8c2f84" />
+<img width="1874" height="899" alt="Screenshot (1009)" src="https://github.com/user-attachments/assets/558084b7-1bd3-4f33-a61d-347821241283" />
 
  Restriction Enzyme Mapper – Circular Map
- <img width="1884" height="891" alt="Screenshot (994)" src="https://github.com/user-attachments/assets/22aca118-d5b1-433d-b12e-f1581ee0ac65" />
- <img width="720" height="827" alt="WhatsApp Image 2026-12-25 at 2 13 50 AM" src="https://github.com/user-attachments/assets/b6d7a711-78da-489e-9c63-0256d4e2d165" />
- <img width="1888" height="884" alt="Screenshot (995)" src="https://github.com/user-attachments/assets/e028bfb5-19c3-44ad-88c8-937e02ca584f" />
- <img width="1890" height="892" alt="Screenshot (996)" src="https://github.com/user-attachments/assets/ddf75aed-39ac-4abf-92a1-46c4d693551b" />
+<img width="1884" height="893" alt="Screenshot (1010)" src="https://github.com/user-attachments/assets/ab3cd247-987a-4f53-bb8d-9c99f1c13aeb" />
+<img width="720" height="1135" alt="WhatsApp Image 2026-12-25 at 3 46 58 AM" src="https://github.com/user-attachments/assets/927880cc-3455-41fd-a518-1bfa424f15c8" />
+<img width="1878" height="895" alt="Screenshot (1011)" src="https://github.com/user-attachments/assets/1495d72f-c1bd-4d19-8ef5-a261c128aba5" />
+<img width="1878" height="899" alt="Screenshot (1012)" src="https://github.com/user-attachments/assets/4c9f5975-a71e-4636-a8f7-bfe85e0cdb49" />
 
 5. DNA Mutation Detector
    <img width="1898" height="892" alt="Screenshot (997)" src="https://github.com/user-attachments/assets/548b2f27-2da7-411b-9406-01b777060954" />
@@ -101,7 +99,7 @@ Features:
    <img width="1884" height="899" alt="Screenshot (1000)" src="https://github.com/user-attachments/assets/8b85e69d-bb9b-4f40-86f7-effa5dcf743f" />
 
 🛠️ Technologies Used
-- Python – Core programming language.
+- Python – Core programming language.   
 - Streamlit – Interactive web application framework.
 - Biopython – Biological sequence analysis and restriction enzyme operations.
 - Primer3-py – PCR primer design.
