@@ -30,3 +30,4 @@ def analyse_dna(sequence):
         "GC Percentage": round(gc_content, 2),
         "AT Percentage": round(at_content, 2)
     }
+
