@@ -1,23 +1,51 @@
 from Bio.Align import PairwiseAligner
 import pandas as pd
 
-def detect_mutations(reference, query):
 
-    reference = "".join(reference.upper().split())
-    query = "".join(query.upper().split())
+# --------------------------------------------------
+# SEQUENCE VALIDATION
+# --------------------------------------------------
 
-    if not reference or not query:
+def clean_sequence(sequence):
+
+    sequence = "".join(sequence.upper().split())
+
+    if not sequence:
         raise ValueError("Both DNA sequences are required.")
 
-    if any(base not in "ATGC" for base in reference + query):
+    if any(base not in "ATGC" for base in sequence):
         raise ValueError("Only A, T, G and C are allowed.")
 
+    return sequence
+
+
+# --------------------------------------------------
+# ALIGNMENT SETTINGS
+# --------------------------------------------------
+
+def create_aligner():
+
     aligner = PairwiseAligner()
+
     aligner.mode = "global"
     aligner.match_score = 2
     aligner.mismatch_score = -1
     aligner.open_gap_score = -2
     aligner.extend_gap_score = -0.5
+
+    return aligner
+
+
+# --------------------------------------------------
+# MUTATION DETECTION
+# --------------------------------------------------
+
+def detect_mutations(reference, query):
+
+    reference = clean_sequence(reference)
+    query = clean_sequence(query)
+
+    aligner = create_aligner()
 
     alignment = aligner.align(reference, query)[0]
     coordinates = alignment.coordinates
@@ -32,11 +60,13 @@ def detect_mutations(reference, query):
         ref_part = reference[r1:r2]
         query_part = query[q1:q2]
 
+        # Substitution
         if r2 > r1 and q2 > q1:
 
             for j, (r, q) in enumerate(zip(ref_part, query_part)):
 
                 if r != q:
+
                     results.append({
                         "Mutation Type": "Substitution",
                         "Position": r1 + j + 1,
@@ -44,6 +74,7 @@ def detect_mutations(reference, query):
                         "Query": q
                     })
 
+        # Deletion
         elif r2 > r1:
 
             results.append({
@@ -53,6 +84,7 @@ def detect_mutations(reference, query):
                 "Query": "-"
             })
 
+        # Insertion
         elif q2 > q1:
 
             results.append({
@@ -63,6 +95,7 @@ def detect_mutations(reference, query):
             })
 
     if not results:
+
         results.append({
             "Mutation Type": "No mutation",
             "Position": "-",
@@ -73,14 +106,16 @@ def detect_mutations(reference, query):
     return pd.DataFrame(results)
 
 
+# --------------------------------------------------
+# ALIGNMENT DISPLAY
+# --------------------------------------------------
+
 def get_alignment(reference, query):
 
-    aligner = PairwiseAligner()
-    aligner.mode = "global"
-    aligner.match_score = 2
-    aligner.mismatch_score = -1
-    aligner.open_gap_score = -2
-    aligner.extend_gap_score = -0.5
+    reference = clean_sequence(reference)
+    query = clean_sequence(query)
+
+    aligner = create_aligner()
 
     alignment = aligner.align(reference, query)[0]
 
